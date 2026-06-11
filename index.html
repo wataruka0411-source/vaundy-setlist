@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaundy ランダムセトリメーカー</title>
+
+<style>
+body {
+    font-family: sans-serif;
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+button {
+    background: white;
+    color: black;
+    border: none;
+    padding: 12px 20px;
+    margin: 5px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+#result {
+    margin-top: 20px;
+    text-align: left;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+}
+
+.song {
+    padding: 3px 0;
+}
+</style>
+</head>
+<body>
+
+<h1>Vaundy セトリ</h1>
+<p>26曲ランダム</p>
+
+<button onclick="generateSetlist()">セトリ生成</button>
+<button onclick="copySetlist()">コピー</button>
+
+<div id="result"></div>
+
+<script>
+
+const songs = [
